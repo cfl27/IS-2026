@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vídeo con Video.js</title>
+    <link href="https://vjs.zencdn.net/7.1.0/video-js.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Reproducción de vídeo con Video.js</h1>
+
+    <video
+        id="my-video"
+        class="video-js"
+        controls
+        preload="auto"
+        width="640"
+        height="360"
+        poster="big-buck-bunny-poster.png"
+        data-setup="{}">
+
+        <source src="big_buck_bunny.mp4" type="video/mp4">
+
+        <p class="vjs-no-js">
+            Para ver este vídeo debes activar JavaScript
+            y utilizar un navegador compatible con HTML5.
+        </p>
+    </video>
+
+    <script src="https://vjs.zencdn.net/7.1.0/video.js"></script>
+</body>
+</html>

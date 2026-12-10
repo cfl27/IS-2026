@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vídeo con HTML5</title>
+</head>
+<body>
+    <h1>Reproducción de vídeo con HTML5</h1>
+
+    <video width="640" height="360" controls poster="big-buck-bunny-poster.png">
+
+        <source src="big_buck_bunny.ogv" type='video/ogg; codecs="theora,vorbis"'>
+        <source src="big_buck_bunny.mp4" type='video/mp4; codecs="avc1.42E01E,mp4a.40.2"'>
+        <source src="big_buck_bunny.webm" type='video/webm; codecs="vp8,vorbis"'>
+
+        <!-- Fallback final -->
+        <p>No se puede reproducir el vídeo.</p>
+        <a href="big_buck_bunny.mp4">
+            <img src="big-buck-bunny-poster.png"
+                 width="640" height="360"
+                 alt="Descargar el vídeo">
+        </a>
+
+    </video>
+
+</body>
+</html>

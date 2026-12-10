@@ -9,3 +9,25 @@ venv/
 .venv/
 
 sesion2-3_monitorizacion/basedatos
+
+# Archivos multimedia
+*.mp4
+*.m4v
+*.ogg
+*.ogv
+*.webm
+*.avi
+*.flv
+*.mov
+*.zip
+
+
+SESION5/html/video5/big-buck-bunny-poster.png
+
+# Credenciales y licencias de Wowza
+SESION5/wowza/conf/*.password
+SESION5/wowza/conf/Server.license
+SESION5/wowza/conf/LicenseDomainCache.properties
+
+# Logs
+*.log

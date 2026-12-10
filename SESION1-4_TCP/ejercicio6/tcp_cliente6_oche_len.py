@@ -31,7 +31,7 @@ s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 s.connect((ip, puerto))
 
 # Ya no hace falta terminar los mensajes en \r\n
-mensajes = ["HOLA", "GUILLERMO", "REDES"]
+mensajes = ["HOLA", "CARMEN", "REDES"]
 
 for msg in mensajes:
     print(f"Enviando: {msg}")

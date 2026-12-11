@@ -31,3 +31,9 @@ SESION5/wowza/conf/LicenseDomainCache.properties
 
 # Logs
 *.log
+
+# SESION6 - Datos de usuarios y claves privadas de Prosody
+SESION6/prosody/data/*
+!SESION6/prosody/data/.vacio
+SESION6/prosody/etc/prosody/certs/*.key
+SESION6/prosody/etc/prosody/certs/*.pem
